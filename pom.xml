@@ -208,7 +208,8 @@
                 <quarkus.native.additional-build-args>
                     --initialize-at-run-time=org.apache.kafka.common.compress.Lz4BlockInputStream,
                     --initialize-at-run-time=org.apache.kafka.common.security.authenticator.SaslClientAuthenticator,
-                    --initialize-at-run-time=org.apache.kafka.common.security.oauthbearer.internals.unsecured.OAuthBearerUnsecuredJws
+                    --initialize-at-run-time=org.apache.kafka.common.security.oauthbearer.internals.unsecured.OAuthBearerUnsecuredJws,
+                    --initialize-at-run-time=org.duckdb
                 </quarkus.native.additional-build-args>
             </properties>
         </profile>
